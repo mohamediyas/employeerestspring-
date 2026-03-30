@@ -1,0 +1,5 @@
+package com.ipm.Employee.exception;
+
+public class ResourceNotFoundException extends RuntimeException {
+    
+}
